@@ -319,8 +319,7 @@
 <rect x="33" y="2296" width="222" height="24" rx="8" fill="#deebe3"/>
 <text x="42" y="2314" font-size="20.00" fill="#3d6555">西湖步行 比较长时间</text></g>
 <rect x="260" y="2242" width="232" height="174" fill="#fdfcf9"/>
-<circle cx="463" cy="2271" r="22" fill="#b85c47"/>
-<text x="463" y="2281" text-anchor="middle" font-size="28" fill="#ffffff">23</text>
+<text x="478" y="2281" text-anchor="end" font-size="28" fill="#303634">23</text>
 <g><title>2026-11-23 硬拉：60×10；100×3、6、1</title>
 <rect x="265" y="2296" width="222" height="24" rx="8" fill="#dce7f2"/>
 <text x="274" y="2314" font-size="20.00" fill="#345775">硬拉</text></g>
@@ -339,8 +338,15 @@
 <text x="1638" y="2281" text-anchor="end" font-size="28" fill="#89897e">28</text>
 <rect x="28" y="2416" width="232" height="174" fill="#f2f1ec"/>
 <text x="246" y="2455" text-anchor="end" font-size="28" fill="#89897e">29</text>
+<g><title>2026-11-29 爬山：时长、路线未说明</title>
+<rect x="33" y="2470" width="222" height="24" rx="8" fill="#dce7f2"/>
+<text x="42" y="2488" font-size="20.00" fill="#345775">爬山</text></g>
 <rect x="260" y="2416" width="232" height="174" fill="#fdfcf9"/>
 <text x="478" y="2455" text-anchor="end" font-size="28" fill="#303634">30</text>
+<g><title>2026-11-30 深蹲：重量、组次未说明
+引体向上：组次未说明</title>
+<rect x="265" y="2470" width="222" height="24" rx="8" fill="#dce7f2"/>
+<text x="274" y="2488" font-size="20.00" fill="#345775">深蹲 · 引体向上</text></g>
 <rect x="492" y="2416" width="232" height="174" fill="#fdfcf9"/>
 <text x="710" y="2455" text-anchor="end" font-size="28" fill="#b9b8af">12月1日</text>
 <rect x="724" y="2416" width="232" height="174" fill="#fdfcf9"/>
