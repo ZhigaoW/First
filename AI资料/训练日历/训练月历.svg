@@ -397,14 +397,17 @@
 <rect x="265" y="2818" width="222" height="24" rx="8" fill="#dce7f2"/>
 <text x="274" y="2836" font-size="20.00" fill="#345775">卧推</text></g>
 <rect x="492" y="2764" width="232" height="174" fill="#fdfcf9"/>
-<circle cx="695" cy="2793" r="22" fill="#b85c47"/>
-<text x="695" y="2803" text-anchor="middle" font-size="28" fill="#ffffff">15</text>
+<text x="710" y="2803" text-anchor="end" font-size="28" fill="#303634">15</text>
 <rect x="724" y="2764" width="232" height="174" fill="#fdfcf9"/>
 <text x="942" y="2803" text-anchor="end" font-size="28" fill="#303634">16</text>
 <rect x="956" y="2764" width="232" height="174" fill="#fdfcf9"/>
 <text x="1174" y="2803" text-anchor="end" font-size="28" fill="#303634">17</text>
+<g><title>2026-12-17 深蹲：60×10；80×8；100×6×2</title>
+<rect x="961" y="2818" width="222" height="24" rx="8" fill="#dce7f2"/>
+<text x="970" y="2836" font-size="20.00" fill="#345775">深蹲</text></g>
 <rect x="1188" y="2764" width="232" height="174" fill="#fdfcf9"/>
-<text x="1406" y="2803" text-anchor="end" font-size="28" fill="#303634">18</text>
+<circle cx="1391" cy="2793" r="22" fill="#b85c47"/>
+<text x="1391" y="2803" text-anchor="middle" font-size="28" fill="#ffffff">18</text>
 <rect x="1420" y="2764" width="232" height="174" fill="#f2f1ec"/>
 <text x="1638" y="2803" text-anchor="end" font-size="28" fill="#89897e">19</text>
 <rect x="28" y="2938" width="232" height="174" fill="#f2f1ec"/>
